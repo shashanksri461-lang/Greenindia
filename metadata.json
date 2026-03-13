@@ -1,0 +1,7 @@
+{
+  "name": "Green India Green Services",
+  "description": "Premier provider of Garden Construction, Interior Designing, Water Fountain Maintenance, and Landscaping services based in Patna.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
